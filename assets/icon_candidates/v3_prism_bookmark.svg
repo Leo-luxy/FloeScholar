@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    
+    <clipPath id="squircle">
+      <rect x="92" y="92" width="840" height="840" rx="190" ry="190" />
+    </clipPath>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16" />
+      <feOffset dx="0" dy="14" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.42" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="auroraGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+
+    <linearGradient id="bg3" x1="150" y1="92" x2="880" y2="932" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="50%" stop-color="#14233F" />
+      <stop offset="100%" stop-color="#0C3547" />
+    </linearGradient>
+    <linearGradient id="iceBack3" x1="280" y1="200" x2="760" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="iceFront3" x1="260" y1="260" x2="720" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="48%" stop-color="#E0F2FE" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.84" />
+    </linearGradient>
+    <linearGradient id="bookmark3" x1="560" y1="210" x2="660" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="92" y="92" width="840" height="840" fill="url(#bg3)" />
+    <ellipse cx="640" cy="270" rx="280" ry="220" fill="#2DD4BF" fill-opacity="0.28" filter="url(#auroraGlow)" />
+    <!-- 底座水位与冰影 -->
+    <polygon points="150,760 512,686 874,760 874,932 150,932" fill="#082F49" fill-opacity="0.65" />
+
+    <!-- 错层冰晶书册 -->
+    <g filter="url(#softShadow)">
+      <!-- 后层深冰封底 -->
+      <path d="M336 218 L704 218 C734 218 756 240 756 270 L756 710 L512 790 L336 734 Z" fill="url(#iceBack3)" />
+      <!-- 中层玻璃书页折面 -->
+      <path d="M298 250 L664 250 C694 250 716 272 716 302 L716 742 L298 742 Z" fill="#BAE6FD" fill-opacity="0.55" />
+      <!-- 主书册：左面冰晶切面（融合冰峰剪影） -->
+      <path d="M256 300 C256 274 278 252 304 252 L636 252 C666 252 688 274 688 304 L688 730 C688 760 666 782 636 782 L304 782 C278 782 256 760 256 734 Z" fill="url(#iceFront3)" />
+      <!-- 书脊垂直晶棱 -->
+      <rect x="256" y="252" width="68" height="530" rx="22" fill="#0284C7" fill-opacity="0.88" />
+      <!-- 书封面浮冰折纸山峰图案 -->
+      <polygon points="370,636 474,458 552,554 606,496 650,636" fill="#0EA5E9" fill-opacity="0.28" />
+      <polygon points="370,636 474,458 518,636" fill="#0284C7" fill-opacity="0.34" />
+      <!-- 学术文本横条 -->
+      <rect x="372" y="348" width="246" height="22" rx="11" fill="#0F172A" fill-opacity="0.22" />
+      <rect x="372" y="394" width="186" height="20" rx="10" fill="#0F172A" fill-opacity="0.16" />
+      <!-- 发光极光书签 -->
+      <polygon points="564,218 646,218 646,456 605,416 564,456" fill="url(#bookmark3)" />
+      <!-- 书签顶部北极星 -->
+      <path d="M605 268 L613 292 L637 300 L613 308 L605 332 L597 308 L573 300 L597 292 Z" fill="#FFFFFF" />
+    </g>
+  </g>
+  <rect x="92" y="92" width="840" height="840" rx="190" ry="190" fill="none" stroke="#A5F3FC" stroke-opacity="0.35" stroke-width="5" />
+</svg>

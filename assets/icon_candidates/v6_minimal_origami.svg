@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    
+    <clipPath id="squircle">
+      <rect x="92" y="92" width="840" height="840" rx="190" ry="190" />
+    </clipPath>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16" />
+      <feOffset dx="0" dy="14" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.42" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="auroraGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+
+    <linearGradient id="bg6" x1="92" y1="92" x2="932" y2="932" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="100%" stop-color="#111C2D" />
+    </linearGradient>
+    <linearGradient id="topL6" x1="250" y1="220" x2="512" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+    <linearGradient id="topR6" x1="512" y1="220" x2="774" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="botL6" x1="220" y1="540" x2="512" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="botR6" x1="512" y1="540" x2="804" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="92" y="92" width="840" height="840" fill="url(#bg6)" />
+    <ellipse cx="512" cy="512" rx="300" ry="260" fill="#2DD4BF" fill-opacity="0.14" filter="url(#auroraGlow)" />
+
+    <!-- 对称折纸几何：上方浮冰双翼/书页峰顶，下方水下冰山/倒影书脊 -->
+    <g filter="url(#softShadow)">
+      <!-- 上半部：既是山峰又是打开的书页 -->
+      <polygon points="512,216 250,478 512,530" fill="url(#topL6)" />
+      <polygon points="512,216 774,478 512,530" fill="url(#topR6)" />
+      <!-- 中轴水线发光分界 -->
+      <rect x="208" y="518" width="608" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.88" />
+      <!-- 下半部：冰山海面以下菱面与双栏镜像 -->
+      <polygon points="228,546 512,546 512,796 320,694" fill="url(#botL6)" />
+      <polygon points="796,546 512,546 512,796 704,694" fill="url(#botR6)" />
+      <!-- 书页折角高光三角 -->
+      <polygon points="512,356 410,458 512,486" fill="#0F172A" fill-opacity="0.12" />
+      <polygon points="512,356 614,458 512,486" fill="#FFFFFF" fill-opacity="0.22" />
+    </g>
+  </g>
+  <rect x="92" y="92" width="840" height="840" rx="190" ry="190" fill="none" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="4" />
+</svg>

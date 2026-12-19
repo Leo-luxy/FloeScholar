@@ -1,0 +1,40 @@
+# macOS 系统文件
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# 前端依赖与编译产物
+frontend/node_modules/
+backend/static/
+
+# 打包构建产物
+build/
+dist/
+*.dmg
+*.dmg.sha256
+*.app/
+*.spec
+
+# 本地隐私、数据库、密钥与日志
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.log
+*.pem
+*.key
+
+# IDE 配置
+.idea/
+.vscode/

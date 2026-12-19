@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    
+    <clipPath id="squircle">
+      <rect x="92" y="92" width="840" height="840" rx="190" ry="190" />
+    </clipPath>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16" />
+      <feOffset dx="0" dy="14" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.42" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="auroraGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+
+    <linearGradient id="bg4" x1="92" y1="92" x2="932" y2="932" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="55%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#CCFBF1" />
+    </linearGradient>
+    <linearGradient id="floe4" x1="190" y1="530" x2="834" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="52%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <linearGradient id="book4" x1="250" y1="240" x2="770" y2="610" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E3A5F" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="92" y="92" width="840" height="840" fill="url(#bg4)" />
+    <!-- 浅水波纹理 -->
+    <ellipse cx="512" cy="706" rx="340" ry="74" fill="#0EA5E9" fill-opacity="0.14" />
+
+    <!-- 下方深海浮冰底座 -->
+    <g filter="url(#softShadow)">
+      <polygon points="186,640 342,562 682,562 838,640 738,766 512,812 286,766" fill="#0C4A6E" />
+      <polygon points="186,640 342,554 682,554 838,640 670,694 512,724 354,694" fill="url(#floe4)" />
+      <polyline points="186,640 354,694 512,724 670,694 838,640" stroke="#99F6E4" stroke-opacity="0.85" stroke-width="5" fill="none" />
+    </g>
+
+    <!-- 上方沉稳深海蓝展开书卷 -->
+    <g filter="url(#softShadow)">
+      <path d="M244 274 C244 258 260 248 278 252 C372 272 448 292 504 326 L504 606 C442 572 364 558 268 572 C252 574 244 562 244 548 Z" fill="url(#book4)" />
+      <path d="M780 274 C780 258 764 248 746 252 C652 272 576 292 520 326 L520 606 C582 572 660 558 756 572 C772 574 780 562 780 548 Z" fill="#0284C7" />
+      <rect x="503" y="322" width="18" height="286" rx="9" fill="#5EEAD4" />
+      <rect x="292" y="346" width="154" height="22" rx="11" fill="#E0F2FE" fill-opacity="0.34" />
+      <rect x="292" y="396" width="164" height="24" rx="12" fill="#2DD4BF" />
+      <rect x="292" y="450" width="136" height="20" rx="10" fill="#E0F2FE" fill-opacity="0.28" />
+      <rect x="572" y="346" width="154" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.36" />
+      <rect x="572" y="396" width="162" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.95" />
+      <rect x="572" y="450" width="138" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.30" />
+    </g>
+  </g>
+  <rect x="92" y="92" width="840" height="840" rx="190" ry="190" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="6" />
+</svg>
