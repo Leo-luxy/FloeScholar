@@ -2,6 +2,33 @@
 
 **FloeScholar** 是一款面向 macOS 科研与精读场景的原生桌面文献阅读器（1:1 复刻 ReadArc 极简高效体验，并强化了**文献库多级文件夹分类**与**分栏两侧句子级双向同步高光**）。
 
+## 界面预览
+
+![FloeScholar 功能演示](assets/screenshots/demo.gif)
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/01-library.png" alt="文献库与多级文件夹" width="100%" /><br />
+      <sub><b>文献库与多级文件夹</b> — 封面网格、多级分类树、递归计数与彩色标签</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/02-reader-split.png" alt="原版对照双栏阅读与 AI 侧栏" width="100%" /><br />
+      <sub><b>原版对照双栏阅读</b> — 2x Retina PDF + 坐标锚定译文镜像与 AI 对话侧栏</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/03-discover.png" alt="找论文多源检索工作台" width="100%" /><br />
+      <sub><b>「找论文」多源检索</b> — 左列表 · 右详情面板，直连 arXiv / 谷歌学术 / 知网等</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/04-career-3d.png" alt="学术阅读生涯与 3D 知识图谱" width="100%" /><br />
+      <sub><b>学术阅读生涯</b> — 可旋转 3D 研究主题知识图谱、近 14 日精读节奏与投入排行</sub>
+    </td>
+  </tr>
+</table>
+
 ## 核心特性
 
 1. **Apple 原生 + OpenGlass UI 液态玻璃、物理弹簧动效、多级文件夹与 AI 自动归类**
